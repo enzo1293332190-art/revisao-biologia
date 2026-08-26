@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas do Corpo Humano - Biologia</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-digestorio: #e67e22;
+            --accent-respiratorio: #3498db;
+            --accent-cardiaco: #e74c3c;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #34495e);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 6px solid #ccc;
+        }
+
+        section.digestorio { border-left-color: var(--accent-digestorio); }
+        section.respiratorio { border-left-color: var(--accent-respiratorio); }
+        section.cardiaco { border-left-color: var(--accent-cardiaco); }
+
+        h2 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fisiologia Humana</h1>
+        <p>Resumo de Biologia: Sistemas Digestório, Respiratório e Cardíaco</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Sistema Digestório -->
+        <section class="digestorio">
+            <h2>1. Sistema Digestório</h2>
+            <p>Responsável por transformar os alimentos ingeridos em nutrientes aproveitáveis pelo organismo, eliminando o que não é digerido.</p>
+            
+            <h3>Principais Órgãos e Funções:</h3>
+            <ul>
+                <li><span class="highlight">Boca:</span> Início da digestão mecânica (dentes) e química (enzima amilase salivar na saliva).</li>
+                <li><span class="highlight">Faringe e Esôfago:</span> Tubos que conduzem o bolo alimentar até o estômago através de movimentos peristálticos.</li>
+                <li><span class="highlight">Estômago:</span> Produz o suco gástrico (ácido clorídrico e pepsina), que digere principalmente proteínas.</li>
+                <li><span class="highlight">Intestino Delgado:</span> Local onde ocorre a maior parte da digestão e a absorção dos nutrientes (dividido em duodeno, jejuno e íleo).</li>
+                <li><span class="highlight">Intestino Grosso:</span> Absorção de água e formação das fezes.</li>
+                <li><span class="highlight">Órgãos Anexos:</span> Fígado (produz a bile), Pâncreas (produz o suco pancreático) e Glândulas Salivares.</li>
+            </ul>
+        </section>
+
+        <!-- Sistema Respiratório -->
+        <section class="respiratorio">
+            <h2>2. Sistema Respiratório</h2>
+            <p>Garante a captação de oxigênio ($O_2$) do ambiente para a produção de energia e a eliminação do gás carbônico ($CO_2$) gerado pelas células.</p>
+            
+            <h3>Principais Órgãos e Processos:</h3>
+            <ul>
+                <li><span class="highlight">Vias Aéreas:</span> Fossas nasais (filtram, aquecem e umedecem o ar), faringe, laringe, traqueia e brônquios.</li>
+                <li><span class="highlight">Pulmões:</span> Órgãos esponjosos onde se encontram os brônquiolos e os alvéolos pulmonares.</li>
+                <li><span class="highlight">Alvéolos Pulmonares:</span> Pequenos sacos de ar onde ocorre a <span class="highlight">hematose</span> (troca gasosa entre o ar e o sangue por difusão).</li>
+                <li><span class="highlight">Movimentos Respiratórios:</span> 
+                    <ul>
+                        <li><strong>Inspiração:</strong> O diafragma e os músculos intercostais contraem-se, o volume do tórax aumenta e o ar entra.</li>
+                        <li><strong>Expiração:</strong> O diafragma e os músculos relaxam, o volume diminui e o ar é expulso.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Sistema Cardíaco / Circulatório -->
+        <section class="cardiaco">
+            <h2>3. Sistema Cardíaco (Circulatório)</h2>
+            <p>Responsável por transportar nutrientes, oxigênio, hormônios e resíduos metabólicos por todo o corpo por meio do sangue.</p>
+            
+            <h3>Componentes Principais:</h3>
+            <ul>
+                <li><span class="highlight">Coração:</span> Órgão muscular oco dividido em 4 cavidades: 2 átrios (superiores, recebem sangue) e 2 ventrículos (inferiores, bombeiam sangue).</li>
+                <li><span class="highlight">Vasos Sanguíneos:</span> 
+                    <ul>
+                        <li><strong>Artérias:</strong> Transportam o sangue que sai do coração sob alta pressão.</li>
+                        <li><strong>Veias:</strong> Conduzem o sangue de volta para o coração (possuem válvulas para evitar o refluxo).</li>
+                        <li><strong>Capilares:</strong> Vasos extremamente finos onde ocorrem as trocas de substâncias com os tecidos.</li>
+                    </ul>
+                </li>
+                <li><span class="highlight">Tipos de Circulação (Humana):</span>
+                    <ul>
+                        <li><strong>Pequena Circulação (Pulmonar):</strong> Coração $\rightarrow$ Pulmões $\rightarrow$ Coração (oxigenação do sangue).</li>
+                        <li><strong>Grande Circulação (Sistêmica):</strong> Coração $\rightarrow$ Resto do Corpo $\rightarrow$ Coração (distribuição de oxigênio e nutrientes).</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Material de Apoio de Biologia</p>
+    </footer>
+
+</body>
+</html>

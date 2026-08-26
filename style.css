@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas de Fisiologia Humana</title>
+    <!-- Importação de fonte moderna e ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --digestorio: #f97316;
+            --respiratorio: #0ea5e9;
+            --cardiaco: #ef4444;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding-bottom: 3rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem 2rem;
+            background: radial-gradient(circle at center, #1e293b 0%, var(--bg-dark) 100%);
+            border-bottom: 1px solid #334155;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, #38bdf8, #818cf8, #f43f5e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            border-top: 5px solid #ccc;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Cores específicas de cada sistema nos cartões */
+        .card.digestorio { border-top-color: var(--digestorio); }
+        .card.respiratorio { border-top-color: var(--respiratorio); }
+        .card.cardiaco { border-top-color: var(--cardiaco); }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card-header i {
+            font-size: 2rem;
+        }
+
+        .card.digestorio .card-header i { color: var(--digestorio); }
+        .card.respiratorio .card-header i { color: var(--respiratorio); }
+        .card.cardiaco .card-header i { color: var(--cardiaco); }
+
+        .card h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+        }
+
+        .card > p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 1.2rem 0 0.6rem;
+            color: var(--text-main);
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.3rem;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+            position: relative;
+            padding-left: 1.2rem;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--text-muted);
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #fff;
+        }
+
+        /* Sublistas internas */
+        ul ul {
+            margin-top: 0.4rem;
+            margin-left: 1rem;
+        }
+        
+        ul ul li::before {
+            content: "-";
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #334155;
+            padding-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fisiologia Humana</h1>
+        <p>Atlas interativo e resumo estruturado dos sistemas corporais</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Sistema Digestório -->
+        <div class="card digestorio">
+            <div class="card-header">
+                <i class="fa-solid fa-utensils"></i>
+                <h2>Sistema Digestório</h2>
+            </div>
+            <p>Transforma alimentos em nutrientes assimiláveis e descarta resíduos.</p>
+            
+            <h3>Órgãos Principais</h3>
+            <ul>
+                <li><span class="highlight">Boca:</span> Início da digestão mecânica e química (amilase salivar).</li>
+                <li><span class="highlight">Esôfago:</span> Condução por movimentos peristálticos.</li>
+                <li><span class="highlight">Estômago:</span> Ação do suco gástrico e digestão de proteínas.</li>
+                <li><span class="highlight">Intestino Delgado:</span> Principal local de absorção de nutrientes.</li>
+                <li><span class="highlight">Intestino Grosso:</span> Absorção de água e formação de fezes.</li>
+                <li><span class="highlight">Anexos:</span> Fígado (bile) e Pâncreas (suco pancreático).</li>
+            </ul>
+        </div>
+
+        <!-- Sistema Respiratório -->
+        <div class="card respiratorio">
+            <div class="card-header">
+                <i class="fa-solid fa-lungs"></i>
+                <h2>Sistema Respiratório</h2>
+            </div>
+            <p>Garante a captação de oxigênio ($O_2$) e a eliminação do gás carbônico ($CO_2$).</p>
+            
+            <h3>Componentes e Processos</h3>
+            <ul>
+                <li><span class="highlight">Vias Aéreas:</span> Fossas nasais, faringe, laringe, traqueia e brônquios.</li>
+                <li><span class="highlight">Alvéolos Pulmonares:</span> Local da <span class="highlight">hematose</span> (troca gasosa).</li>
+                <li><span class="highlight">Mecânica Respiratória:</span>
+                    <ul>
+                        <li><strong>Inspiração:</strong> Contração do diafragma, entrada de ar.</li>
+                        <li><strong>Expiração:</strong> Relaxamento, saída de ar.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Sistema Cardíaco -->
+        <div class="card cardiaco">
+            <div class="card-header">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <h2>Sistema Cardíaco</h2>
+            </div>
+            <p>Transporta oxigênio, nutrientes e resíduos por todo o organismo.</p>
+            
+            <h3>Estrutura e Circulação</h3>
+            <ul>
+                <li><span class="highlight">Coração:</span> 4 cavidades (2 átrios e 2 ventrículos).</li>
+                <li><span class="highlight">Vasos Sanguíneos:</span> 
+                    <ul>
+                        <li><strong>Artérias:</strong> Saem do coração sob alta pressão.</li>
+                        <li><strong>Veias:</strong> Retornam ao coração (com válvulas).</li>
+                        <li><strong>Capilares:</strong> Onde ocorrem as trocas teciduais.</li>
+                    </ul>
+                </li>
+                <li><span class="highlight">Tipos de Circulação:</span>
+                    <ul>
+                        <li><strong>Pequena (Pulmonar):</strong> Coração $\leftrightarrow$ Pulmões.</li>
+                        <li><strong>Grande (Sistêmica):</strong> Coração $\leftrightarrow$ Corpo.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Projeto Acadêmico de Biologia &bull; 2026</p>
+    </footer>
+
+</body>
+</html>
